@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="description" content="Submit a transaction complaint to ResolveBank and review its investigation status.">
+  <title>Complaint portal | ResolveBank</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#main" aria-label="ResolveBank complaint portal home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>Resolve<span class="brand-light">Bank</span></span>
+    </a>
+    <span class="secure-label"><span class="secure-dot" aria-hidden="true"></span> Customer support</span>
+  </header>
+
+  <main id="main" class="page-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">TRANSACTION SUPPORT</p>
+      <h1 id="page-title">Let’s look into it.</h1>
+      <p class="intro-copy">Tell us what happened with your transaction. We’ll bring the relevant details together here.</p>
+    </section>
+
+    <div class="portal-grid">
+      <section class="card complaint-card" aria-labelledby="complaint-heading">
+        <div class="card-heading">
+          <div>
+            <p class="step-label">YOUR REQUEST</p>
+            <h2 id="complaint-heading">Investigate a transaction</h2>
+          </div>
+          <span class="heading-icon" aria-hidden="true">↗</span>
+        </div>
+
+        <form id="complaint-form" novalidate>
+          <div class="field-group">
+            <label for="transaction-id">Transaction ID <span class="required">*</span></label>
+            <p class="field-hint" id="transaction-hint">Find this in your transaction history or receipt.</p>
+            <input id="transaction-id" name="transactionId" type="text" value="TX001" placeholder="For example, TX001" autocomplete="off" spellcheck="false" aria-describedby="transaction-hint transaction-error" required>
+            <p class="field-error" id="transaction-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <label for="complaint-description">What happened? <span class="required">*</span></label>
+            <p class="field-hint" id="description-hint">Share a few details so we can understand your concern.</p>
+            <textarea id="complaint-description" name="description" rows="5" maxlength="1200" placeholder="Describe the issue with your transaction…" aria-describedby="description-hint description-error character-count" required></textarea>
+            <div class="field-footer">
+              <p class="field-error" id="description-error" aria-live="polite"></p>
+              <span class="character-count" id="character-count">0 / 1200</span>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="button button-primary" type="submit"><span>Investigate complaint</span><span aria-hidden="true">→</span></button>
+            <button class="button button-secondary" id="clear-form" type="button">Clear form</button>
+          </div>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="card results-card" aria-labelledby="results-heading" aria-live="polite">
+        <div class="card-heading results-heading">
+          <div>
+            <p class="step-label">INVESTIGATION</p>
+            <h2 id="results-heading">Your results</h2>
+          </div>
+          <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Not started</span>
+        </div>
+        <p class="results-intro">Once connected, your investigation details will appear here.</p>
+
+        <div class="result-list">
+          <article class="result-item">
+            <span class="result-icon bank-icon" aria-hidden="true">⌂</span>
+            <div class="result-copy"><h3>Bank status</h3><p>Waiting for bank services</p></div>
+            <span class="result-arrow" aria-hidden="true">· · ·</span>
+          </article>
+          <article class="result-item">
+            <span class="result-icon payment-icon" aria-hidden="true">⇄</span>
+            <div class="result-copy"><h3>Payment status</h3><p>Waiting for payment services</p></div>
+            <span class="result-arrow" aria-hidden="true">· · ·</span>
+          </article>
+          <article class="result-item report-item">
+            <span class="result-icon report-icon" aria-hidden="true">▤</span>
+            <div class="result-copy"><h3>Resolution report</h3><p>A summary will be available after investigation.</p></div>
+          </article>
+        </div>
+
+        <div class="integration-note"><span class="info-icon" aria-hidden="true">i</span><p>Investigation results will be available when banking services are connected.</p></div>
+      </section>
+    </div>
+
+    <footer class="page-footer"><span>ResolveBank</span><span>Here to help with your transactions.</span></footer>
+  </main>
+</body>
+</html>
