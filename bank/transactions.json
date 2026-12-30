@@ -1,0 +1,222 @@
+[
+  {
+    "transactionId": "TX001",
+    "date": "2026-12-29",
+    "merchant": "Amazon",
+    "amount": 500,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Pending"
+  },
+  {
+    "transactionId": "TX002",
+    "date": "2026-12-29",
+    "merchant": "Bengaluru Metro",
+    "amount": 120,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX003",
+    "date": "2026-12-28",
+    "merchant": "Fresh Basket",
+    "amount": 1842.75,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX004",
+    "date": "2026-12-27",
+    "merchant": "Cedar Digital Payroll",
+    "amount": 62500,
+    "currency": "INR",
+    "type": "Credit",
+    "status": "SUCCESS",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX005",
+    "date": "2026-12-26",
+    "merchant": "Swiggy",
+    "amount": 643,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX006",
+    "date": "2026-12-25",
+    "merchant": "Bharat Petroleum",
+    "amount": 2350,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX007",
+    "date": "2026-12-24",
+    "merchant": "Book Nook",
+    "amount": 899,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "FAILED",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX008",
+    "date": "2026-12-23",
+    "merchant": "Urban Threads",
+    "amount": 2499,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Completed"
+  },
+  {
+    "transactionId": "TX009",
+    "date": "2026-12-22",
+    "merchant": "Urban Threads refund",
+    "amount": 2499,
+    "currency": "INR",
+    "type": "Credit",
+    "status": "SUCCESS",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX010",
+    "date": "2026-12-21",
+    "merchant": "Tata Play Fiber",
+    "amount": 999,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX011",
+    "date": "2026-12-20",
+    "merchant": "Neighborhood Pharmacy",
+    "amount": 518.25,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX012",
+    "date": "2026-12-19",
+    "merchant": "Blue Oak Studios",
+    "amount": 7500,
+    "currency": "INR",
+    "type": "Credit",
+    "status": "SUCCESS",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX013",
+    "date": "2026-12-18",
+    "merchant": "City Electricity Bill",
+    "amount": 1680,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX014",
+    "date": "2026-12-17",
+    "merchant": "Railway ticket booking",
+    "amount": 1245,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "FAILED",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX015",
+    "date": "2026-12-16",
+    "merchant": "Decathlon",
+    "amount": 3299,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX016",
+    "date": "2026-12-15",
+    "merchant": "The Corner Cafe",
+    "amount": 385,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX017",
+    "date": "2026-12-14",
+    "merchant": "Apartment maintenance",
+    "amount": 2750,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX018",
+    "date": "2026-12-29",
+    "merchant": "Lakeview Optics",
+    "amount": 2600,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "PENDING",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX019",
+    "date": "2026-12-12",
+    "merchant": "Jio Prepaid",
+    "amount": 399,
+    "currency": "INR",
+    "type": "Debit",
+    "status": "SUCCESS",
+    "moneyDeducted": true,
+    "refundStatus": "Not applicable"
+  },
+  {
+    "transactionId": "TX020",
+    "date": "2026-12-11",
+    "merchant": "Savings interest",
+    "amount": 246.5,
+    "currency": "INR",
+    "type": "Credit",
+    "status": "SUCCESS",
+    "moneyDeducted": false,
+    "refundStatus": "Not applicable"
+  }
+]
