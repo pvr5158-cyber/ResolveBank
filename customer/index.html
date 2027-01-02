@@ -39,7 +39,7 @@
           <div class="field-group">
             <label for="transaction-id">Transaction ID <span class="required">*</span></label>
             <p class="field-hint" id="transaction-hint">Find this in your transaction history or receipt.</p>
-            <input id="transaction-id" name="transactionId" type="text" value="TX001" placeholder="For example, TX001" autocomplete="off" spellcheck="false" aria-describedby="transaction-hint transaction-error" required>
+            <input id="transaction-id" name="transactionId" type="text" placeholder="Enter your transaction ID" autocomplete="off" spellcheck="false" aria-describedby="transaction-hint transaction-error" required>
             <p class="field-error" id="transaction-error" aria-live="polite"></p>
           </div>
 
@@ -69,26 +69,25 @@
           </div>
           <span class="status-pill"><span class="status-dot" aria-hidden="true"></span> Not started</span>
         </div>
-        <p class="results-intro">Once connected, your investigation details will appear here.</p>
+        <p class="results-intro" id="results-intro">Enter a transaction ID and describe the issue to begin your investigation.</p>
 
         <div class="result-list">
           <article class="result-item">
             <span class="result-icon bank-icon" aria-hidden="true">⌂</span>
-            <div class="result-copy"><h3>Bank status</h3><p>Waiting for bank services</p></div>
+            <div class="result-copy"><h3>Bank status</h3><p id="bank-result">Waiting for bank services</p></div>
             <span class="result-arrow" aria-hidden="true">· · ·</span>
           </article>
           <article class="result-item">
             <span class="result-icon payment-icon" aria-hidden="true">⇄</span>
-            <div class="result-copy"><h3>Payment status</h3><p>Waiting for payment services</p></div>
+            <div class="result-copy"><h3>Payment status</h3><p id="payment-result">Waiting for payment services</p></div>
             <span class="result-arrow" aria-hidden="true">· · ·</span>
           </article>
           <article class="result-item report-item">
             <span class="result-icon report-icon" aria-hidden="true">▤</span>
-            <div class="result-copy"><h3>Resolution report</h3><p>A summary will be available after investigation.</p></div>
+            <div class="result-copy"><h3>Resolution report</h3><p id="resolution-report">A summary will be available after investigation.</p></div>
           </article>
         </div>
 
-        <div class="integration-note"><span class="info-icon" aria-hidden="true">i</span><p>Investigation results will be available when banking services are connected.</p></div>
       </section>
     </div>
 

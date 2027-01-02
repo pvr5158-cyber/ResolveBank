@@ -6,6 +6,18 @@ const descriptionError = document.querySelector('#description-error');
 const formMessage = document.querySelector('#form-message');
 const characterCount = document.querySelector('#character-count');
 const clearButton = document.querySelector('#clear-form');
+const bankResult = document.querySelector('#bank-result');
+const paymentResult = document.querySelector('#payment-result');
+const resolutionReport = document.querySelector('#resolution-report');
+const resultsIntro = document.querySelector('#results-intro');
+const statusLabel = document.querySelector('.status-pill');
+
+const initialResults = {
+  bank: 'Waiting for bank services',
+  payment: 'Waiting for payment services',
+  report: 'A summary will be available after investigation.',
+  intro: 'Enter a transaction ID and describe the issue to begin your investigation.'
+};
 
 function setFieldError(input, errorElement, message) {
   errorElement.textContent = message;
@@ -41,9 +53,18 @@ function validateFields() {
   return valid;
 }
 
+function clearResults() {
+  bankResult.textContent = initialResults.bank;
+  paymentResult.textContent = initialResults.payment;
+  resolutionReport.textContent = initialResults.report;
+  resultsIntro.textContent = initialResults.intro;
+  statusLabel.lastChild.textContent = ' Not started';
+}
+
 form.addEventListener('submit', (event) => {
   event.preventDefault();
   formMessage.textContent = '';
+  clearResults();
 
   if (!validateFields()) {
     const firstInvalidField = form.querySelector('[aria-invalid="true"]');
@@ -51,7 +72,12 @@ form.addEventListener('submit', (event) => {
     return;
   }
 
-  formMessage.textContent = 'Your details are ready. Investigation results will appear here once banking services are connected.';
+  bankResult.textContent = 'Awaiting bank data';
+  paymentResult.textContent = 'Awaiting payment data';
+  resolutionReport.textContent = 'A report will appear when transaction data is available.';
+  resultsIntro.textContent = 'Investigation is pending.';
+  statusLabel.lastChild.textContent = ' Pending';
+  formMessage.textContent = 'Form validated. Investigation pending.';
 });
 
 transactionInput.addEventListener('input', () => {
@@ -83,5 +109,6 @@ clearButton.addEventListener('click', () => {
   setFieldError(descriptionInput, descriptionError, '');
   characterCount.textContent = '0 / 1200';
   formMessage.textContent = '';
+  clearResults();
   transactionInput.focus();
 });
